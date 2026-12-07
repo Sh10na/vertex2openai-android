@@ -1,0 +1,19 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Upstream Python code is fetched at build time by the workflow.
+# Keep only our own entry point under version control.
+app/src/main/python/*
+!app/src/main/python/launcher.py
+
+# OS noise
+.DS_Store
+Thumbs.db
